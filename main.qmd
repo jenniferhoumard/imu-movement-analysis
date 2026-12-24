@@ -1,0 +1,24 @@
+---
+title: "IMU Movement Analysis — R"
+author: "Jennifer Houmard"
+format: html
+editor: visual
+---
+
+# Libraries
+
+```{r}
+library(dplyr)
+library(ggplot2)
+library(readr)
+```
+# Data import
+
+# Descriptive statistics
+
+# Data visualization
+
+# Statistical analysis
+
+# Results
+
